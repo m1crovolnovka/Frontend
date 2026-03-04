@@ -1,0 +1,13 @@
+.custom-hover-btn {
+  background-color: #0a192f !important; /* Цвет как у хедера */
+  color: white !important;
+  border-radius: 10px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.custom-hover-btn:hover {
+  background-color: #1a2e4d !important; /* Чуть светлее при наведении */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(10, 25, 47, 0.3);
+}
